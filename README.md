@@ -1,6 +1,6 @@
 # Cryptography & Network Security — M.Sc. Cyber Security Part 1
 
-Clean Python implementations of classical ciphers, symmetric block encryption, cryptanalysis, and cryptographic hash functions for **Cryptography & Network Security** (*B. K. Birla College of Arts, Science & Commerce (Autonomous), Kalyan*).
+Clean Python implementations, unit lecture notes, question bank, and practical PDF for **Cryptography & Network Security** (*B. K. Birla College of Arts, Science & Commerce (Autonomous), Kalyan*).
 
 ## Algorithms Included (`algorithms/`)
 
@@ -13,10 +13,15 @@ Clean Python implementations of classical ciphers, symmetric block encryption, c
 | [`md5_algorithm.py`](algorithms/md5_algorithm.py) | Hash Function | Stdlib | Computes MD5 digest for user input |
 | [`sha1_algorithm.py`](algorithms/sha1_algorithm.py) | Hash Function | Stdlib | Computes SHA-1 digest using `hashlib` |
 
+## Notes & Practical Documents (`notes/`, `practicals/`)
+- [`notes/unit-02-notes.pdf`](notes/unit-02-notes.pdf) — Unit II: Symmetric Key Cryptography (16p)
+- [`notes/unit-04-notes.pdf`](notes/unit-04-notes.pdf) — Unit IV: Hash Functions & Integrity (20p)
+- [`notes/cryptography-network-security-qb.pdf`](notes/cryptography-network-security-qb.pdf) — Question Bank (2p)
+- [`practicals/crypto-practicals.pdf`](practicals/crypto-practicals.pdf) — Practical Code Sheet (6p)
+
 ## How to Run
 
 ```bash
-# Stdlib scripts
 python3 algorithms/caesar_cryptanalysis.py
 python3 algorithms/substitution_cipher.py
 python3 algorithms/transposition_cipher.py
@@ -29,6 +34,5 @@ python3 algorithms/blowfish_algorithm.py
 ```
 
 ## Educational Security Notes
-- **Blowfish (ECB mode)** is used here strictly to demonstrate block cipher APIs — ECB leaks plaintext patterns, and Blowfish's 64-bit block size is legacy (SWEET32). Use **AES-256-GCM** or **ChaCha20-Poly1305** in production.
-- **MD5** and **SHA-1** are broken against collision attacks. Use **SHA-256 / SHA-3** for integrity verification and **Argon2id / bcrypt** for passwords.
-- Classical ciphers (Caesar, simple transposition) provide no real security today and are studied for historical & cryptanalysis fundamentals.
+- **Blowfish (ECB mode)** is legacy/pattern-leaking — use **AES-256-GCM** or **ChaCha20-Poly1305** in production.
+- **MD5** and **SHA-1** are broken against collision attacks — use **SHA-256 / SHA-3** or **Argon2id / bcrypt**.
